@@ -29,11 +29,12 @@
   
 - all these should be optional fields.
 #### 3. preferences
-- This section should contain 3 fields job,type and location.
-- job:
-- preference section should contain the field to get the information about the field of the job user is looking for.
-- should contain field to select type of the job (fulltime or parttime).
-- job location preference
+- This section should contain 3 fields job,type and job-location.
+
+- job: To get the information about the field of the job user is looking for.
+- Type: should select fulltime or parttime.
+- job-location: To enter preferred job location.
+
 - all these fields are optional
 ***
 ### Recommendations
