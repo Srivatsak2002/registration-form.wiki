@@ -5,7 +5,7 @@
 2. on clicking register button registration form must be displayed.
 
 
-## Registration page related information
+## Registration form related information
 ###### Form should have 3 sections
 1. Personal details
 2. Educational background
