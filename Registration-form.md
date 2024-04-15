@@ -6,7 +6,7 @@
 
 
 ## Registration form related information
-###### Form should have 3 sections
+###### Form should contain 3 sections
 1. Personal details
 2. Educational background
 3. preferences
