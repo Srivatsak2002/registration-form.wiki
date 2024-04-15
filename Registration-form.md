@@ -22,20 +22,20 @@
   
 + make address and location as optional fields and all other as mandatory fields.
 #### 2. educational background
-- This section should contain 2 fields type and file.
++ This section should contain 2 fields type and file.
   
 - Type: a drop down menu for selecting highest qualification, options should be 1oth,12th,graduation,post graduation.
 - File: this field is for uploding certidicate of user's highest qualification.type of the file should be jpeg,pdf or doc,file should be greater then 0kb and should not be greater then 5mb.
   
-- all these should be optional fields.
++ all these should be optional fields.
 #### 3. preferences
-- This section should contain 3 fields job,type and job-location.
++ This section should contain 3 fields job,type and job-location.
 
 - job: To get the information about the field of the job user is looking for.
 - Type: should select fulltime or parttime.
 - job-location: To enter preferred job location.
 
-- all these fields are optional
++ all these fields should be optional
 ***
 ### Recommendations
 1. use json schema for validations.
