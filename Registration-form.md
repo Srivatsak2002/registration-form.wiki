@@ -1,4 +1,4 @@
-# create a registration form using react js and typescript
+# Create a registration form using react js and typescript
 ***
 ## Home page related information
 1. create a home page it should contain register button for registration
